@@ -30,7 +30,7 @@ Under **devilsbusiness**, I run six brands and projects:
 
 ## Taking over a business
 
-I am looking for businesses, parts of businesses and online projects whose owners want a successor. My search profile in short: a purchase price of up to about €200,000, ideally businesses that run day to day without me on site, otherwise businesses in Thuringia.
+I am looking for businesses, parts of businesses and online projects whose owners want a successor. My search profile in short: a purchase price of up to about €200,000, businesses that can be run independent of location or with an established team, otherwise businesses in Thuringia.
 
 Details and a one-page profile to pass on: [Takeovers & stakes](https://philippwinkelbauer.com/uebernahmen.html) · [Search profile](https://philippwinkelbauer.com/suchprofil.html)
 
