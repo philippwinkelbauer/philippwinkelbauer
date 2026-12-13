@@ -17,7 +17,7 @@ Alongside my own businesses, I have worked in the technical infrastructure of De
 
 ## Businesses & brands
 
-Under **devilsbusiness**, I run six brands and projects:
+Under **devilsbusiness**, I run seven brands and projects:
 
 | Project | Focus |
 | --- | --- |
@@ -27,12 +27,15 @@ Under **devilsbusiness**, I run six brands and projects:
 | [actionabenteuer](https://actionabenteuer.de) | Experience gifts and offers to compare |
 | [athleticarchery](https://athleticarchery.com) | Performance clothing for the international archery market |
 | [Mimi Katzenshop](https://www.mimi-katzenshop.de/) | Cat trees and cat furniture with buying guides, taken over as an existing shop and carried on |
+| [rollatorgaragen](https://www.rollatorgaragen.de/) | Lockable, weatherproof steel garages for rollators, wheelchairs and mobility scooters, made in Thuringia; taken over in December 2026 and carried on |
 
 ## Taking over a business
 
 I am looking for businesses, parts of businesses and online projects whose owners want a successor. My search profile in short: a purchase price of up to about €200,000, businesses that can be run independent of location or with an established team, otherwise businesses in Thuringia.
 
 Details and a one-page profile to pass on: [Takeovers & stakes](https://philippwinkelbauer.com/uebernahmen.html) · [Search profile](https://philippwinkelbauer.com/suchprofil.html)
+
+Thinking about selling an online business? The [valuation calculator](https://devilsbusiness.de/wert-online-geschaeft/) gives a first guide value in two minutes, and [devilsbusiness.de](https://devilsbusiness.de/unternehmensnachfolge/) explains how a takeover works.
 
 ## Learning & development
 
