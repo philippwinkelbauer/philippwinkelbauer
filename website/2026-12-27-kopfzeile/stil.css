@@ -1,0 +1,515 @@
+/* ------------------------------------------------------------------
+   philippwinkelbauer.com — Stylesheet
+   Handschrift in Anlehnung an devilsbusiness.de
+   Papier / Tinte / ein Rot · Archivo · Source Serif 4 · IBM Plex Mono
+   ------------------------------------------------------------------ */
+
+:root{
+  --papier:#F8F5F4;
+  --papier-2:#EFEAE9;
+  --linie:#DED7D6;
+  --linie-dunkel:#2C2625;
+  --tinte:#100B0A;
+  --tinte-2:#1C1614;
+  --grau:#5D5655;
+  --grau-hell:#9E9695;
+  --grau-dunkel:#C4BBBA;
+  --rot:#A73D3F;
+  --rot-tief:#8A2F31;
+  --rot-glut:#D67A77;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --mx:clamp(20px,5vw,60px);
+  --col:1180px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:var(--papier);
+  color:var(--tinte);
+  font-family:var(--serif);
+  font-size:17px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+
+h1,h2,h3{font-family:var(--display);margin:0;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
+p{margin:0}
+img{max-width:100%;display:block}
+
+a{color:var(--rot-tief)}
+
+.huelle{max-width:var(--col);margin-inline:auto;padding-inline:var(--mx)}
+
+.label{
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--grau);display:block;
+}
+.label.hell{color:var(--rot-glut)}
+
+.springen{
+  position:absolute;left:-9999px;top:0;background:var(--rot);color:#fff;
+  padding:10px 16px;font-family:var(--mono);font-size:12px;z-index:99;
+}
+.springen:focus{left:var(--mx);top:10px}
+
+/* ---------- Kopf ---------- */
+
+.kopf{border-bottom:1px solid transparent}
+.kopf .huelle{
+  display:flex;align-items:center;gap:clamp(16px,3vw,40px);
+  padding-top:22px;padding-bottom:22px;flex-wrap:wrap;
+}
+.kopf .marke{
+  font-family:var(--display);font-weight:800;font-size:17px;letter-spacing:-.02em;
+  text-decoration:none;color:var(--papier);margin-right:auto;white-space:nowrap;
+}
+.kopf .marke .punkt{color:var(--rot-glut)}
+.kopf nav{display:flex;gap:clamp(14px,2.4vw,28px);flex-wrap:wrap}
+.kopf nav a,.kopf nav button.nav-knopf{
+  font-family:var(--display);font-weight:500;font-size:14.5px;text-decoration:none;
+  color:var(--grau-dunkel);border:0;border-bottom:1px solid transparent;
+  padding:2px 0 3px;background:none;cursor:pointer;
+}
+.kopf nav a:hover,.kopf nav a[aria-current="page"],
+.kopf nav button.nav-knopf:hover,.kopf nav button.nav-knopf[aria-current="page"]{
+  color:var(--papier);border-bottom-color:var(--rot)
+}
+
+.kopf-hell{border-bottom-color:var(--linie);background:var(--papier)}
+.kopf-hell .marke{color:var(--tinte)}
+.kopf-hell .marke .punkt{color:var(--rot)}
+.kopf-hell nav a,.kopf-hell nav button.nav-knopf{color:var(--grau)}
+.kopf-hell nav a:hover,.kopf-hell nav a[aria-current="page"],
+.kopf-hell nav button.nav-knopf:hover,.kopf-hell nav button.nav-knopf[aria-current="page"]{
+  color:var(--tinte);border-bottom-color:var(--rot)
+}
+
+.kopf-dunkel{position:relative;z-index:2;background:transparent}
+
+.sprache{display:inline-flex;border:1px solid var(--linie-dunkel)}
+.sprache button{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;background:transparent;
+  color:var(--grau-hell);border:0;padding:7px 11px;cursor:pointer;
+}
+.sprache button[aria-pressed="true"]{background:var(--rot);color:#fff}
+.kopf-hell .sprache{border-color:var(--linie)}
+.kopf-hell .sprache button{color:var(--grau)}
+.kopf-hell .sprache button[aria-pressed="true"]{color:#fff}
+
+/* ---------- Hero ---------- */
+
+.hero{
+  position:relative;overflow:hidden;background:var(--tinte);color:var(--papier);
+  padding-bottom:clamp(56px,9vw,110px);
+}
+.hero .signet-gross{
+  position:absolute;right:-11%;top:6%;width:min(46vw,540px);height:auto;
+  color:var(--rot);opacity:.11;pointer-events:none;
+}
+.hero-inhalt{position:relative;z-index:1;padding-top:clamp(40px,7vw,84px)}
+.hero h1{
+  font-weight:800;font-size:clamp(31px,5.2vw,58px);color:var(--papier);
+  margin-top:20px;max-width:19ch;
+}
+.hero .unter{
+  font-size:clamp(16.5px,1.8vw,19px);line-height:1.58;color:var(--grau-dunkel);
+  margin-top:24px;max-width:56ch;
+}
+.knopf-reihe{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+
+.knopf{
+  font-family:var(--display);font-weight:600;font-size:14.5px;letter-spacing:.01em;
+  padding:13px 22px;text-decoration:none;display:inline-block;
+  border:1px solid transparent;cursor:pointer;
+}
+.knopf-voll{background:var(--rot);color:#fff}
+.knopf-voll:hover{background:var(--rot-tief)}
+.knopf-rand{border-color:#453D3B;color:var(--papier)}
+.knopf-rand:hover{border-color:var(--rot-glut);color:var(--rot-glut)}
+.abschnitt .knopf-rand,.kopf-hell .knopf-rand{border-color:var(--linie);color:var(--tinte)}
+.abschnitt .knopf-rand:hover,.kopf-hell .knopf-rand:hover{border-color:var(--rot);color:var(--rot)}
+
+/* ---------- Seitenkopf (Unterseiten) ---------- */
+
+.seitenkopf{
+  background:var(--papier-2);border-bottom:1px solid var(--linie);
+  padding:clamp(44px,7vw,86px) 0 clamp(40px,6vw,72px);
+}
+.seitenkopf h1{
+  font-weight:800;font-size:clamp(29px,4.6vw,50px);margin-top:18px;max-width:20ch;
+}
+.seitenkopf .unter{
+  margin-top:22px;max-width:60ch;color:var(--grau);font-size:17.5px;line-height:1.6;
+}
+
+/* ---------- Abschnitte ---------- */
+
+.abschnitt{padding:clamp(52px,7.5vw,100px) 0}
+.abschnitt + .abschnitt{border-top:1px solid var(--linie)}
+.abschnitt-2{background:var(--papier-2);border-top:1px solid var(--linie)}
+.abschnitt-kopf{max-width:62ch}
+.abschnitt-kopf h2{font-weight:800;font-size:clamp(25px,3.4vw,38px);margin-top:16px}
+.abschnitt-kopf p{margin-top:20px;color:var(--grau);max-width:58ch}
+
+.fliess{margin-top:26px;max-width:62ch}
+.fliess p + p{margin-top:18px}
+.fliess p{color:var(--grau)}
+.fliess strong{color:var(--tinte);font-weight:600}
+.quellen{margin-top:28px;display:flex;gap:20px;flex-wrap:wrap;align-items:baseline;
+  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.quellen span{color:var(--grau-hell)}
+.quellen a{color:var(--rot-tief);text-decoration:none;border-bottom:1px solid var(--linie);padding-bottom:2px}
+.quellen a:hover{border-bottom-color:var(--rot)}
+
+/* ---------- Karten 01/02/03 ---------- */
+
+.karten{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(20px,3vw,40px);margin-top:clamp(34px,4vw,54px);
+}
+.karte{border-top:2px solid var(--tinte);padding-top:20px}
+.karte .nr{
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--rot);display:block;
+}
+.karte h3{font-weight:700;font-size:21px;margin-top:12px}
+.karte p{margin-top:14px;color:var(--grau);font-size:16.5px;line-height:1.58}
+
+/* ---------- Kompetenz-Raster ---------- */
+
+.raster{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(18px,2.4vw,30px);margin-top:clamp(30px,4vw,48px);
+}
+.feld{border:1px solid var(--linie);background:var(--papier);padding:24px 22px 26px}
+.feld .nr{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--rot);display:block}
+.feld h3{font-weight:700;font-size:18px;margin-top:12px}
+.feld p{margin-top:12px;color:var(--grau);font-size:16px;line-height:1.55}
+
+.raster-qual{align-items:start}
+.raster-qual .feld{background:var(--papier)}
+.kurse{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.kurse li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:baseline}
+.kurse .jahr{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--rot);
+  font-variant-numeric:tabular-nums;
+}
+.kurse li > span:last-child{font-size:15.5px;line-height:1.45;color:var(--grau)}
+
+/* ---------- Zeilen (Werdegang / Projekte) ---------- */
+
+.zeilen{margin-top:clamp(28px,3.6vw,46px);border-top:1px solid var(--linie)}
+.zeile{
+  display:grid;grid-template-columns:minmax(0,150px) minmax(0,250px) minmax(0,1fr) auto;
+  gap:14px clamp(20px,3.4vw,40px);
+  padding:clamp(22px,3vw,32px) 0;border-bottom:1px solid var(--linie);align-items:start;
+}
+.zeile.zwei{grid-template-columns:minmax(0,260px) minmax(0,1fr) auto}
+.zeile .zeit{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;color:var(--grau);
+  text-transform:uppercase;padding-top:4px;
+}
+.zeile .marke{display:flex;flex-direction:column;gap:6px}
+.zeile .marke b{font-family:var(--display);font-weight:700;font-size:19px;letter-spacing:-.02em}
+.zeile .marke span{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--grau);
+}
+.zeile p{color:var(--grau);font-size:16.5px;line-height:1.58;max-width:58ch}
+.zeile .zum{
+  font-family:var(--display);font-weight:600;font-size:14px;text-decoration:none;
+  color:var(--rot-tief);white-space:nowrap;border-bottom:1px solid var(--linie);padding-bottom:2px;
+}
+.zeile .zum:hover{border-bottom-color:var(--rot)}
+
+/* ---------- Zitat ---------- */
+
+.zitat{background:var(--tinte);color:var(--papier);padding:clamp(52px,8vw,96px) 0;text-align:center}
+.zitat .signet-klein{width:46px;height:46px;color:var(--rot-glut);margin:0 auto 26px;display:block}
+.zitat blockquote{
+  margin:0 auto;font-family:var(--display);font-weight:700;letter-spacing:-.02em;
+  font-size:clamp(22px,3.2vw,34px);line-height:1.18;max-width:26ch;
+}
+.zitat .quelle{
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--grau-hell);margin-top:24px;
+}
+
+/* ---------- Zeugnis-Stimmen ---------- */
+
+.stimmen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,30px);margin-top:clamp(30px,4vw,46px)}
+.stimme{border-left:2px solid var(--rot);padding:4px 0 6px 20px}
+.stimme p{font-size:17px;line-height:1.55;color:var(--tinte)}
+.stimme .quelle{ /* Kontrast WCAG AA, 02.11.2026 */
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--grau);margin-top:14px;
+}
+
+/* ---------- Zähler ---------- */
+
+.zaehler{display:flex;gap:clamp(28px,6vw,72px);flex-wrap:wrap;margin-top:clamp(32px,4vw,48px)}
+.zaehler .zahl{
+  font-family:var(--display);font-weight:700;font-size:38px;letter-spacing:-.03em;
+  color:var(--rot);line-height:1;font-variant-numeric:tabular-nums;display:block;
+}
+.zaehler .was{
+  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--grau);margin-top:10px;display:block;
+}
+
+/* ---------- Portrait ---------- */
+
+.portrait-block{
+  display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);
+  gap:clamp(26px,4vw,54px);align-items:start;
+}
+.portrait{position:relative;border:1px solid var(--linie);background:var(--papier-2);aspect-ratio:760/997;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait .ersatz{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:14px;color:var(--grau-hell);
+}
+.portrait .ersatz .monogramm{
+  font-family:var(--display);font-weight:800;font-size:56px;letter-spacing:-.03em;color:var(--linie);
+}
+.portrait .ersatz .hinweis{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+.portrait-bu{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--grau-hell);margin-top:12px;
+}
+
+/* ---------- Kontakt ---------- */
+
+.kontakt-abschnitt{
+  background:var(--tinte-2);color:var(--papier);padding:clamp(52px,7.5vw,96px) 0;
+}
+.kontakt-gitter{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(30px,5vw,72px);align-items:start}
+.kontakt-gitter h2{font-weight:800;font-size:clamp(24px,3.2vw,36px);margin-top:16px;color:var(--papier)}
+.kontakt-gitter p{margin-top:20px;color:var(--grau-dunkel);max-width:52ch}
+.daten{display:grid;gap:22px}
+.daten .posten{border-top:1px solid #322B29;padding-top:14px}
+.daten .posten .schild{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--grau-hell);display:block;
+}
+.daten-hell .posten .schild{color:var(--grau)} /* Kontrast WCAG AA, 02.11.2026 */
+.daten .posten .wert{
+  font-family:var(--display);font-weight:600;font-size:16.5px;margin-top:8px;display:block;color:var(--papier)
+}
+.daten .posten a{color:var(--rot-glut);text-decoration:none;border-bottom:1px solid #4A3F3D}
+.daten .posten a:hover{border-bottom-color:var(--rot-glut)}
+.daten .posten .wert + .wert{margin-top:6px}
+
+/* ---------- Formular ---------- */
+
+.formular-gitter{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,5vw,64px);align-items:start}
+.formular{display:grid;gap:18px;min-width:0}
+.formular label{display:block}
+.formular .schild{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--grau);display:block;margin-bottom:8px;
+}
+.formular input,.formular textarea{
+  width:100%;font-family:var(--serif);font-size:16.5px;color:var(--tinte);
+  background:var(--papier);border:1px solid var(--linie);padding:12px 14px;border-radius:0;
+}
+.formular input:focus,.formular textarea:focus{outline:2px solid var(--rot);outline-offset:-1px;border-color:var(--rot)}
+.formular textarea{min-height:150px;resize:vertical}
+.formular .hinweis{font-size:14.5px;color:var(--grau);margin-top:12px;max-width:46ch}
+.daten-hell .posten{border-top-color:var(--linie)}
+.daten-hell .posten .wert{color:var(--tinte)}
+.daten-hell .posten a{color:var(--rot-tief);border-bottom-color:var(--linie)}
+
+/* ---------- Fuß ---------- */
+
+.fuss{background:var(--tinte);color:var(--grau-dunkel);padding:clamp(44px,6vw,72px) 0 34px}
+.fussgitter{
+  display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));
+  gap:clamp(26px,4vw,50px);
+}
+.fussgitter .marke-block b{
+  font-family:var(--display);font-weight:800;font-size:17px;color:var(--papier);display:block;letter-spacing:-.02em;
+}
+.fussgitter .marke-block .punkt{color:var(--rot-glut)}
+.fussgitter .marke-block p{margin-top:12px;font-size:15.5px;color:var(--grau-hell);max-width:34ch}
+.fussgitter .spalte .schild{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--grau-hell);display:block;margin-bottom:14px;
+}
+.fussgitter .spalte a,.fussgitter .spalte button.nav-knopf{
+  display:block;font-family:var(--display);font-weight:500;font-size:15px;color:var(--grau-dunkel);
+  text-decoration:none;margin-bottom:9px;background:none;border:0;padding:0;cursor:pointer;text-align:left;
+}
+.fussgitter .spalte a:hover,.fussgitter .spalte button.nav-knopf:hover{color:var(--rot-glut)}
+.fusszeile{
+  margin-top:clamp(34px,4vw,52px);padding-top:22px;border-top:1px solid #2A2321;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--grau-hell);
+}
+.fusszeile a{color:var(--grau-hell);text-decoration:none}
+.fusszeile a:hover{color:var(--rot-glut)}
+
+/* ---------- Rechtstext ---------- */
+
+.rechtstext{max-width:70ch}
+.rechtstext h2{font-size:22px;font-weight:700;margin-top:38px}
+.rechtstext h2:first-child{margin-top:0}
+.rechtstext p{margin-top:14px;color:var(--grau)}
+.rechtstext .platzhalter{background:#F3E4E4;color:var(--rot-tief);padding:1px 6px;font-family:var(--mono);font-size:13px}
+
+/* ---------- Seiten-Routing (Einzeldatei-Vorschau) ---------- */
+
+.seite[hidden]{display:none!important}
+
+/* ---------- Responsiv ---------- */
+
+@media (max-width:960px){
+  .karten,.raster,.stimmen{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kontakt-gitter,.formular-gitter{grid-template-columns:1fr}
+  .fussgitter{grid-template-columns:1fr 1fr}
+  .fussgitter .marke-block{grid-column:1/-1}
+  .zeile{grid-template-columns:minmax(0,130px) minmax(0,1fr)}
+  .zeile .zum{grid-column:1/-1}
+}
+@media (max-width:720px){
+  .karten,.raster,.stimmen{grid-template-columns:1fr}
+  .zeile,.zeile.zwei{grid-template-columns:1fr}
+  .portrait-block{grid-template-columns:1fr}
+  .portrait{max-width:320px}
+  .hero .signet-gross{width:min(62vw,300px);right:-14%;top:auto;bottom:2%;opacity:.09}
+  .kopf .huelle{gap:12px}
+  .kopf nav{gap:14px}
+  .fussgitter{grid-template-columns:1fr}
+}
+/* Handy: Sprachumschalter immer neben dem Namen, Menue darunter. Vorher brauchte die Kopfzeile unter 390 px drei Zeilen. */
+@media (max-width:580px){
+  .kopf nav{order:3;flex-basis:100%;column-gap:18px}
+}
+
+/* ================= Fassung 2: Partner-Positionierung ================= */
+
+/* Hero mit Portrait */
+.hero-gitter{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.66fr);
+  gap:clamp(28px,5vw,72px);align-items:center;
+}
+.hero-portrait{position:relative}
+.hero-portrait img{
+  width:100%;height:auto;display:block;
+  border:1px solid #2C2625;filter:saturate(.92) contrast(1.03);
+}
+.hero-portrait::after{
+  content:"";position:absolute;inset:auto -14px -14px auto;width:56%;height:38%;
+  border-right:1px solid var(--rot);border-bottom:1px solid var(--rot);opacity:.55;pointer-events:none;
+}
+.hero .hero-gitter .unter{max-width:44ch}
+.hero h1{max-width:16ch}
+
+/* Kompakter Werdegang */
+.verlauf{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:0}
+.verlauf li{
+  display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:16px;
+  padding:13px 0;border-bottom:1px solid var(--linie);align-items:baseline;
+}
+.verlauf li:first-child{border-top:1px solid var(--linie)}
+.jahr-breit{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--grau);
+  text-transform:uppercase;font-variant-numeric:tabular-nums;
+}
+.verlauf li > span:last-child{font-family:var(--display);font-weight:500;font-size:16.5px}
+
+.nachsatz{margin-top:20px;color:var(--grau);font-size:15.5px;line-height:1.55;max-width:52ch}
+
+/* Zwei Spalten auf der Personenseite */
+.zwei-spalten{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,5vw,70px);align-items:start}
+
+/* Portrait auf der Personenseite */
+.portrait-figur{margin:0}
+.portrait-block{grid-template-columns:minmax(0,280px) minmax(0,1fr)}
+.stimme{border-left:2px solid var(--rot);padding:2px 0 4px 20px;margin:22px 0 0}
+.stimme p{font-size:18px;line-height:1.5;color:var(--tinte)}
+.stimme .quelle{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--grau);margin-top:14px;display:block;
+}
+
+@media (max-width:900px){
+  .hero-gitter{grid-template-columns:1fr;gap:32px}
+  .hero-portrait{max-width:320px}
+  .hero h1,.hero .hero-gitter .unter{max-width:100%}
+  .zwei-spalten{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .verlauf li{grid-template-columns:1fr;gap:4px}
+}
+
+/* Vier Regeln als 2x2-Raster statt 3+1 */
+.raster-vier{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:720px){ .raster-vier{grid-template-columns:1fr} }
+
+@media (max-width:720px){
+  .portrait-block{grid-template-columns:1fr}
+  .portrait-figur .portrait{max-width:260px}
+}
+
+/* ================= Formular-Versand und Käuferseite (02.11.2026) ================= */
+
+.formular .pflicht{color:var(--rot-tief);margin-left:.2em}
+.formular-zwei{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.formular select{
+  width:100%;font-family:var(--serif);font-size:16.5px;color:var(--tinte);
+  background:var(--papier);border:1px solid var(--linie);padding:12px 14px;border-radius:0;
+}
+.formular select:focus{outline:2px solid var(--rot);outline-offset:-1px;border-color:var(--rot)}
+.formular .einwilligung{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.5;color:var(--tinte)}
+.formular .einwilligung input{width:18px;height:18px;min-width:18px;margin:3px 0 0;padding:0;accent-color:var(--rot);flex:0 0 auto}
+.formular .einwilligung input:focus-visible{outline:2px solid var(--rot);outline-offset:2px}
+.formular .einwilligung a,.formular .hinweis a,.formular-meldung a{color:var(--rot-tief)}
+.formular .pflicht-legende{font-size:14.5px;color:var(--grau);margin-top:-6px}
+.formular-falle{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.formular-meldung{overflow-wrap:anywhere;border:1px solid var(--rot);border-left-width:3px;padding:16px 18px;background:#FCF0F0;color:var(--rot-tief);font-size:16px;line-height:1.5}
+.formular-meldung.ok{border-color:var(--linie);border-left-color:var(--rot);background:var(--papier-2);color:var(--tinte)}
+.formular-meldung[hidden]{display:none}
+.formular-meldung:focus{outline:2px solid var(--rot);outline-offset:2px}
+.abstand-oben{margin-top:clamp(28px,3.6vw,46px)}
+.daten-hell .posten .wert-klein{font-family:var(--serif);font-weight:400;font-size:15px;color:var(--grau);margin-top:4px}
+.seitenkopf .knopf-reihe{margin-top:28px}
+.seitenkopf .knopf-rand{border-color:var(--linie);color:var(--tinte)}
+.seitenkopf .knopf-rand:hover{border-color:var(--rot);color:var(--rot)}
+@media (max-width:720px){ .formular-zwei{grid-template-columns:1fr} }
+
+/* ================= Kompakter, mit roten Linien, alle Seiten (27.11.2026) ================= */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.abschnitt{padding:clamp(40px,5.2vw,68px) 0;scroll-margin-top:8px}
+.seitenkopf{padding:clamp(34px,5vw,60px) 0 clamp(30px,4.4vw,52px)}
+.seitenkopf h1{margin-top:14px}
+.seitenkopf .unter{margin-top:18px}
+.seitenkopf .knopf-reihe{margin-top:24px}
+.abschnitt-kopf .label::before,.seitenkopf .label::before{content:"";display:inline-block;width:28px;height:2px;background:var(--rot);vertical-align:middle;margin:-2px 12px 0 0}
+.abschnitt-kopf h2{margin-top:12px}
+.abschnitt-kopf p{margin-top:14px}
+.abstand-oben{margin-top:clamp(24px,3vw,36px)}
+.fliess{margin-top:20px}
+.raster{margin-top:clamp(22px,2.8vw,32px);gap:clamp(14px,1.8vw,20px)}
+.feld{border-top:2px solid var(--rot);padding:20px 22px 22px}
+.feld h3{margin-top:10px}
+.feld p{margin-top:10px}
+.karten{margin-top:clamp(24px,3vw,36px)}
+.karte{border-top-color:var(--rot);padding-top:16px}
+.karte h3{margin-top:10px}
+.karte p{margin-top:10px}
+.verlauf{margin-top:18px}
+.verlauf li{padding:11px 0}
+.verlauf li:first-child{border-top:2px solid var(--rot)}
+.zitat{padding:clamp(40px,5.5vw,64px) 0}
+.zitat .signet-klein{margin-bottom:20px}
+.zitat .quelle{margin-top:18px}
+.kontakt-abschnitt{padding:clamp(40px,5.5vw,68px) 0}
+.knopf{transition:background-color .15s,border-color .15s,color .15s}
+a:focus-visible,button:focus-visible{outline:2px solid var(--rot-glut);outline-offset:3px}
+.abschnitt a:focus-visible,.seitenkopf a:focus-visible,.abschnitt button:focus-visible{outline-color:var(--rot)}
